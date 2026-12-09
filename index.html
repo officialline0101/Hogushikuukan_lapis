@@ -806,10 +806,12 @@
                 <span class="highlight-text">オプション</span>
             </div>
             <div class="irradiations">
-                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
-                <div class="info-textopop">2150円</div>
+                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="1000">水素吸引</button>
+                <div class="info-textopop">1000円</div>
                 <button type="button" id="repeatirradiations" onclick="selectirradiations(this)" data-price="15000">ヘッドマッサージ</button>
                 <div class="info-textopop">1900円</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
+                <div class="info-textopop">2150円</div>
             </div>
         </div>
 
@@ -831,10 +833,12 @@
                 <span class="highlight-text">オプション</span>
             </div>
             <div class="irradiations">
-                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
-                <div class="info-textopop">2150円</div>
+                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="1000">水素吸引</button>
+                <div class="info-textopop">1000円</div>
                 <button type="button" id="repeatirradiations" onclick="selectirradiations(this)" data-price="15000">ヘッドマッサージ</button>
                 <div class="info-textopop">1900円</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
+                <div class="info-textopop">2150円</div>
             </div>
         </div>
 
@@ -856,10 +860,12 @@
                 <span class="highlight-text">マッサージコース：オプション</span>
             </div>
             <div class="irradiations">
-                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
-                <div class="info-textopop">2150円</div>
+                <button type="button" id="firstirradiations" onclick="selectirradiations(this)" data-price="1000">水素吸引</button>
+                <div class="info-textopop">1000円</div>
                 <button type="button" id="repeatirradiations" onclick="selectirradiations(this)" data-price="15000">ヘッドマッサージ</button>
                 <div class="info-textopop">1900円</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="15000">足ツボマッサージ</button>
+                <div class="info-textopop">2150円</div>
             </div>
         </div>
 
@@ -871,6 +877,13 @@
                 <button type="button" onclick="selectSymptom(this, 'treatment8')" data-price="15000">足ツボマッサージ60分</button>
                 <div class="info-textopop">4300円</div>
             </div>
+            <div class="highlight-background">
+                <span class="highlight-text">オプション</span>
+            </div>
+            <div class="irradiations">
+                <button type="button" onclick="selectirradiations(this)" data-price="1000">水素吸引</button>
+                <div class="info-textopop">1000円</div>
+            </div>
         </div>
 
         <div id="head" class="menu-section">
@@ -880,6 +893,13 @@
             <div class="symptoms">
                 <button type="button" onclick="selectSymptom(this, 'treatment8')" data-price="15000">ヘッドマッサージ60分</button>
                 <div class="info-textopop">5800円</div>
+            </div>
+            <div class="highlight-background">
+                <span class="highlight-text">オプション</span>
+            </div>
+            <div class="irradiations">
+                <button type="button" onclick="selectirradiations(this)" data-price="1000">水素吸引</button>
+                <div class="info-textopop">1000円</div>
             </div>
         </div>
 
@@ -971,8 +991,9 @@
 
         // 訪問回数ごとの時間設定 (例：初めて=20分、2回目以降=15分)
         let irradiationsTimes = {
-            '足ツボマッサージ': 30,
-            'ヘッドマッサージ': 20
+            '水素吸引': 0,
+            'ヘッドマッサージ': 20,
+            '足ツボマッサージ': 30
         };
 
         let selectedirradiationsTime = 0; // 訪問回数で選択された時間
